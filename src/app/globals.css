@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --pv-bg-primary: #1c1410;
+  --pv-bg-secondary: #251b16;
+  --pv-bg-card: #2e221c;
+  --pv-beige: #f5efe6;
+  --pv-beige-secondary: #eae0d2;
+  --pv-sand: #d9cbb8;
+  --pv-text-primary: #f5efe6;
+  --pv-text-secondary: #cbbba8;
+  --pv-border: #47362d;
+}
+
+@theme inline {
+  --color-background: var(--pv-bg-primary);
+  --color-surface: var(--pv-bg-secondary);
+  --color-card: var(--pv-bg-card);
+  --color-beige: var(--pv-beige);
+  --color-foreground: var(--pv-text-primary);
+  --color-muted: var(--pv-text-secondary);
+  --color-border-subtle: var(--pv-border);
+  --font-sans: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  background-color: var(--pv-bg-primary);
+  color: var(--pv-text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--pv-bg-primary);
+  color: var(--pv-text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(245, 239, 230, 0.25);
+  color: #f5efe6;
+}
+
+[class*="bg-[#F5EFE6]"] ::selection,
+[class*="bg-[#EAE0D2]"] ::selection,
+[class*="bg-[#F5EFE6]"]::selection,
+[class*="bg-[#EAE0D2]"]::selection {
+  background-color: rgba(28, 20, 16, 0.88);
+  color: #f5efe6;
+}
+
+/* Subtle architectural grid backdrop */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(245, 239, 230, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 239, 230, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Accessible keyboard focus treatment */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--pv-sand);
+  outline-offset: 3px;
+}
