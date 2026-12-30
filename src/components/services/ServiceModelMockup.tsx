@@ -1357,7 +1357,7 @@ export function ServiceModelMockup({ slug, title }: ServiceModelMockupProps) {
   }, [slug]);
 
   return (
-    <div className="relative flex h-[380px] w-full items-center justify-center sm:h-[440px]">
+    <div className="relative flex h-[280px] w-full items-center justify-center sm:h-[380px] lg:h-[440px]">
       <div
         ref={containerRef}
         role="img"

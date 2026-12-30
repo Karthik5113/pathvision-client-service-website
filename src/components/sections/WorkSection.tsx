@@ -104,19 +104,6 @@ export function WorkSection({ showAllIndexLink = true }: WorkSectionProps) {
                   ))}
                 </div>
               </div>
-
-              <div className="mt-9 border-t border-white/10 pt-6">
-                <Link
-                  href="/work"
-                  className={`group/btn inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold tracking-wider uppercase transition-colors ${activeTheme.buttonClass}`}
-                >
-                  <span>Explore Project</span>
-                  <ArrowUpRight
-                    className="h-4 w-4 transition-transform duration-200 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
-              </div>
               </article>
             </Reveal>
 

@@ -12,7 +12,7 @@ export default function HomePage() {
       <main id="main-content" className="flex-1">
         <HeroSection />
         <AboutSection />
-        <ServicesSection />
+        <ServicesSection showOverviewLink={false} />
         <WorkSection />
       </main>
       <Footer />

@@ -84,7 +84,7 @@ export function AboutSection() {
                   <Reveal key={item.label} delay={0.08 + idx * 0.09}>
                     <div
                       data-crystal-about-pillar=""
-                      className="flex items-center justify-between border border-[#D6C7B4] bg-[#EAE0D2]/55 px-4 py-3 transition-colors duration-200 hover:border-[#1C1410]/40 hover:bg-[#EAE0D2]"
+                      className="flex flex-wrap items-center justify-between gap-2 border border-[#D6C7B4] bg-[#EAE0D2]/55 px-4 py-3 transition-colors duration-200 hover:border-[#1C1410]/40 hover:bg-[#EAE0D2]"
                     >
                       <span
                         data-crystal-about-pillar-label=""
@@ -214,7 +214,7 @@ export function AboutSection() {
                   onMouseEnter={updateCtaOrigin}
                   onMouseMove={updateCtaOrigin}
                   onMouseLeave={updateCtaOrigin}
-                  className="group relative inline-flex items-center gap-2.5 overflow-hidden border border-[#1C1410] bg-transparent px-7 py-3.5 text-sm font-semibold tracking-wide text-[#1C1410] transition-colors duration-[950ms] ease-out hover:text-[#F5EFE6]"
+                  className="group relative inline-flex items-center gap-2 overflow-hidden border border-[#1C1410] bg-transparent px-5 py-3 text-xs font-semibold tracking-wide text-[#1C1410] transition-colors duration-[950ms] ease-out hover:text-[#F5EFE6] sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-sm"
                 >
                   {blobLayers.map((layerClass, idx) => (
                     <span

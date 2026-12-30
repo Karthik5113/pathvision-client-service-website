@@ -4,7 +4,7 @@ import { PROJECT_THEMES, WORK_CONTENT } from "@/data/homepage";
 
 export function WorkDirectory() {
   return (
-    <div className="space-y-24 lg:space-y-28">
+    <div className="space-y-16 sm:space-y-24 lg:space-y-28">
       {WORK_CONTENT.projects.map((project, index) => {
         const theme = PROJECT_THEMES[project.theme];
         const isImageLeft = index % 2 === 1;
@@ -12,7 +12,7 @@ export function WorkDirectory() {
         return (
           <article
             key={project.slug}
-            className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16"
+            className="grid grid-cols-1 items-start gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16"
           >
             {/* Content Column */}
             <div
@@ -32,7 +32,7 @@ export function WorkDirectory() {
                   </span>
                 </div>
 
-                <h3 className="mt-3 font-[family-name:var(--font-cormorant)] text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-[#F5EFE6] sm:text-4xl lg:text-[2.65rem]">
+                <h3 className="mt-3 font-[family-name:var(--font-cormorant)] text-2xl leading-[1.14] font-medium tracking-[-0.02em] text-[#F5EFE6] sm:text-4xl lg:text-[2.65rem]">
                   {project.title} — {project.subtitle}
                 </h3>
               </Reveal>

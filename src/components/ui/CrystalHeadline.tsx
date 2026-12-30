@@ -93,7 +93,7 @@ function OrganicHoverLink({
       onMouseEnter={updateOrigin}
       onMouseMove={updateOrigin}
       onMouseLeave={updateOrigin}
-      className={`group relative inline-flex items-center gap-2.5 overflow-hidden border bg-transparent px-7 py-3.5 text-sm font-semibold tracking-wide transition-colors duration-[950ms] ease-out ${
+      className={`group relative inline-flex items-center justify-center gap-2 overflow-hidden border bg-transparent px-5 py-3 text-xs font-semibold tracking-wide transition-colors duration-[950ms] ease-out sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-sm ${
         isHollowOnHover
           ? "border-[#F5EFE6] text-[#1C1410] hover:text-[#F5EFE6]"
           : "border-[#D9CBB8]/55 text-[#F5EFE6] hover:border-[#F5EFE6] hover:text-[#1C1410]"
@@ -527,7 +527,7 @@ export function CrystalHeadline({
             ref={headingRef}
             id="hero-heading"
             data-crystal-hero-heading=""
-            className="mt-8 font-[family-name:var(--font-cormorant)] text-4xl leading-[1.08] font-medium tracking-[-0.02em] text-[#F5EFE6] sm:mt-10 sm:text-5xl lg:text-[3.4rem] lg:whitespace-nowrap xl:text-[4rem] 2xl:text-[4.35rem]"
+            className="mt-6 font-[family-name:var(--font-cormorant)] text-[2.1rem] leading-[1.12] font-medium tracking-[-0.02em] text-[#F5EFE6] sm:mt-10 sm:text-5xl md:text-[3.1rem] lg:text-[3.4rem] lg:whitespace-nowrap xl:text-[4rem] 2xl:text-[4.35rem]"
           >
             <span>{headlineLead} </span>
             <span
@@ -541,12 +541,12 @@ export function CrystalHeadline({
           <p
             ref={descRef}
             data-crystal-hero-desc=""
-            className="mx-auto mt-9 max-w-[40rem] text-base leading-[1.75] text-[#CBBBA8] sm:mt-11 sm:text-lg sm:leading-[1.75]"
+            className="mx-auto mt-6 max-w-[40rem] text-sm leading-[1.7] text-[#CBBBA8] sm:mt-10 sm:text-base md:text-lg sm:leading-[1.75]"
           >
             {description}
           </p>
 
-          <div className="mt-11 flex flex-wrap items-center justify-center gap-5 sm:mt-12">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:mt-12 sm:gap-5">
             <OrganicHoverLink
               linkRef={primaryCtaRef}
               href={primaryCta.href}

@@ -32,6 +32,18 @@ const PROJECT_SCREEN_GALLERIES: Record<string, string[]> = {
     "/images/screens/carbonlantis/07-reports.png",
     "/images/screens/carbonlantis/08-settings.png",
   ],
+  dravyantra: [
+    "/images/screens/dravyantra/01-dashboard.png",
+    "/images/screens/dravyantra/02-vehicles.png",
+    "/images/screens/dravyantra/03-live-tracking.jpg",
+    "/images/screens/dravyantra/04-trips.png",
+    "/images/screens/dravyantra/05-drivers.png",
+    "/images/screens/dravyantra/06-fuel-management.jpg",
+    "/images/screens/dravyantra/07-alerts.png",
+    "/images/screens/dravyantra/08-analytics.png",
+    "/images/screens/dravyantra/09-reports.png",
+    "/images/screens/dravyantra/10-settings.jpg",
+  ],
 };
 
 export function ProjectScreenMockup({ project }: ProjectScreenMockupProps) {
@@ -82,7 +94,7 @@ export function ProjectScreenMockup({ project }: ProjectScreenMockupProps) {
           ["--rx" as string]: "0deg",
         }}
         aria-label={`${project.title} 3D mobile app showcase`}
-        className="group/device relative flex min-h-[420px] w-full items-center justify-center bg-transparent py-4 sm:min-h-[500px]"
+        className="group/device relative flex min-h-[340px] w-full items-center justify-center bg-transparent py-4 sm:min-h-[460px]"
       >
         {/* Ambient floor shadow */}
         <div
@@ -165,7 +177,7 @@ export function ProjectScreenMockup({ project }: ProjectScreenMockupProps) {
         ["--rx" as string]: "0deg",
       }}
       aria-label={`${project.title} 3D laptop showcase`}
-      className="group/device relative flex min-h-[390px] w-full flex-col items-center justify-center bg-transparent py-4 sm:min-h-[460px]"
+      className="group/device relative flex min-h-[290px] w-full flex-col items-center justify-center bg-transparent py-4 sm:min-h-[420px] lg:min-h-[460px]"
     >
       {/* Ambient studio shadow beneath base */}
       <div

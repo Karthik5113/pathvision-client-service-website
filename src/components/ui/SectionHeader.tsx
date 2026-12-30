@@ -33,7 +33,7 @@ export function SectionHeader({
       </div>
       <h2
         id={headingId}
-        className={`mt-4 font-[family-name:var(--font-cormorant)] text-4xl leading-[1.1] font-medium tracking-[-0.02em] sm:text-[2.75rem] lg:text-[3.25rem] lg:leading-[1.08] ${
+        className={`mt-4 font-[family-name:var(--font-cormorant)] text-3xl leading-[1.14] font-medium tracking-[-0.02em] sm:text-4xl md:text-[2.75rem] lg:text-[3.25rem] lg:leading-[1.08] ${
           isLight ? "text-[#1C1410]" : "text-[#F5EFE6]"
         }`}
       >
@@ -41,7 +41,7 @@ export function SectionHeader({
       </h2>
       {subheading && (
         <p
-          className={`mt-4 text-base leading-relaxed sm:text-lg ${
+          className={`mt-4 text-sm leading-relaxed sm:text-base lg:text-lg ${
             isLight ? "text-[#5C493E]" : "text-[#CBBBA8]"
           }`}
         >

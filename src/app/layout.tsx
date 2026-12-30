@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Cormorant_Garamond, Manrope, Outfit } from "next/font/google";
 import { MotionProvider } from "@/components/providers/MotionProvider";
+import { BackToTopButton } from "@/components/ui/BackToTopButton";
 import { GlobalCursorGlow } from "@/components/ui/GlobalCursorGlow";
 import { SITE_METADATA } from "@/data/homepage";
 import "./globals.css";
@@ -93,6 +94,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <MotionProvider>
           <GlobalCursorGlow />
           {children}
+          <BackToTopButton />
         </MotionProvider>
       </body>
     </html>

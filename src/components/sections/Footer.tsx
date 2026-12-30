@@ -49,7 +49,9 @@ export function Footer() {
                   Home
                 </Link>
               </li>
-              {[...NAVIGATION_ITEMS, CONTACT_NAV_ITEM].map((item) => (
+              {[...NAVIGATION_ITEMS, CONTACT_NAV_ITEM]
+                .filter((item) => item.id !== "services")
+                .map((item) => (
                 <li key={item.id}>
                   <Link
                     href={item.href}
@@ -77,9 +79,12 @@ export function Footer() {
                   <span className="block text-xs text-[#CBBBA8]/70">
                     {FOOTER_CONTENT.contactPlaceholders.email.label}
                   </span>
-                  <span className="text-[#F5EFE6]/90">
+                  <a
+                    href={`mailto:${FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}`}
+                    className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
+                  >
                     {FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}
-                  </span>
+                  </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -91,9 +96,12 @@ export function Footer() {
                   <span className="block text-xs text-[#CBBBA8]/70">
                     {FOOTER_CONTENT.contactPlaceholders.phone.label}
                   </span>
-                  <span className="text-[#F5EFE6]/90">
+                  <a
+                    href={`tel:${FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue.replace(/\s+/g, "")}`}
+                    className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
+                  >
                     {FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue}
-                  </span>
+                  </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -113,7 +121,7 @@ export function Footer() {
             </ul>
           </Reveal>
 
-          {/* Social Link Placeholders */}
+          {/* Social Links */}
           <Reveal delay={0.27} className="lg:col-span-2">
             <h2 className="text-xs font-semibold tracking-[0.2em] text-[#F5EFE6] uppercase">
               Connect
@@ -121,13 +129,14 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5">
               {FOOTER_CONTENT.socialLinks.map((social) => (
                 <li key={social.label}>
-                  <button
-                    type="button"
-                    onClick={() => setActivePlaceholder(social)}
-                    className="text-left text-sm text-[#CBBBA8] transition-colors hover:text-[#F5EFE6]"
+                  <a
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-left text-sm text-[#CBBBA8] transition-colors hover:text-[#F5EFE6] hover:underline"
                   >
                     {social.label}
-                  </button>
+                  </a>
                 </li>
               ))}
             </ul>

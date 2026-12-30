@@ -81,7 +81,8 @@ export function ServicesSection({
 
               return (
                 <Reveal key={service.number} delay={index * 0.12} className="flex">
-                  <article
+                  <Link
+                    href={`/services/${service.slug}`}
                     onMouseEnter={() => setHoveredSlug(service.slug)}
                     onFocus={() => setHoveredSlug(service.slug)}
                     className={`group relative flex w-full flex-col justify-between border bg-[#251B16] p-7 transition-colors duration-300 ${
@@ -114,18 +115,15 @@ export function ServicesSection({
                   </div>
 
                   <div className="mt-6 border-t border-[#47362D]/80 pt-4">
-                    <Link
-                      href="/services"
-                      className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-[#D9CBB8] uppercase transition-colors group-hover:text-[#F5EFE6]"
-                    >
+                    <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-[#D9CBB8] uppercase transition-colors group-hover:text-[#F5EFE6]">
                       <span>{service.shortTitle}</span>
                       <ArrowRight
                         className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
                         aria-hidden="true"
                       />
-                    </Link>
+                    </span>
                   </div>
-                  </article>
+                  </Link>
                 </Reveal>
               );
             })}

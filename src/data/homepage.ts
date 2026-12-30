@@ -372,8 +372,39 @@ export const WORK_CONTENT = {
     "Focused R&D initiatives and system builds across precision agriculture, intelligent mobility, fluidic instrumentation, and environmental carbon telemetry.",
   projects: [
     {
-      slug: "agripulse-360",
+      slug: "carbonlantis",
       code: "PV-01",
+      title: "Carbonlantis",
+      subtitle: "Marine & Blue-Carbon Ecosystem Intelligence Platform",
+      status: "Concept",
+      theme: "oceanBlue",
+      summary:
+        "A coastal and marine blue-carbon intelligence concept pairing pressure-sealed aquatic telemetry pods with spatial and ecological data modeling.",
+      problemStatement:
+        "Monitoring coastal and marine carbon dynamics is logistically demanding due to harsh aquatic environments and limited continuous telemetry coverage.",
+      engineeringFocus:
+        "Exploring marine-grade composite sensor housing geometry, optical water-column sensing, and ecological telemetry visualization.",
+      architectureOverview:
+        "Carbonlantis conceptualizes a hydrodynamic aquatic sensor pod feeding water-quality and coastal carbon telemetry into a spatial monitoring web interface.",
+      keyModules: [
+        "Hydrodynamic pressure-sealed marine sensor pod concept",
+        "Multi-parameter aquatic & optical telemetry acquisition model",
+        "Coastal blue-carbon analytics and spatial visualization interface",
+      ],
+      technologies: [
+        "Marine Telemetry",
+        "Optical Sensing",
+        "System Architecture",
+        "Spatial Analytics",
+        "Product Design",
+      ],
+      image: projectCarbonlantisOceanBlueImage,
+      imageAlt:
+        "Carbonlantis hydrodynamic marine telemetry sensor pod in ocean blue studio lighting",
+    },
+    {
+      slug: "agripulse-360",
+      code: "PV-02",
       title: "AgriPulse 360",
       subtitle: "Smart Agriculture & Field Telemetry Platform",
       status: "Concept",
@@ -401,37 +432,6 @@ export const WORK_CONTENT = {
       image: projectAgriPulseGreenImage,
       imageAlt:
         "AgriPulse 360 matte-black agricultural telemetry sensor node in emerald green studio lighting",
-    },
-    {
-      slug: "imas",
-      code: "PV-02",
-      title: "IMAS",
-      subtitle: "Intelligent Mobility Assistance System",
-      status: "Prototype",
-      theme: "darkBlue",
-      summary:
-        "A functional multi-sensor mobility assistance prototype combining stereo computer vision, spatial perception algorithms, and embedded edge compute.",
-      problemStatement:
-        "Dynamic real-world mobility environments require low-latency obstacle awareness and spatial perception without relying on constant cloud round-trips.",
-      engineeringFocus:
-        "Integrating synchronized dual optical camera feeds, depth estimation, and convolutional neural network inference directly on compact edge compute hardware.",
-      architectureOverview:
-        "The IMAS prototype pairs calibrated stereo vision lenses with onboard edge inference pipelines and real-time spatial telemetry translation for responsive assistance.",
-      keyModules: [
-        "Synchronized stereo-vision optical acquisition & calibration rig",
-        "Real-time CNN perception & depth-assisted spatial awareness pipeline",
-        "Embedded edge compute integration with low-latency telemetry output",
-      ],
-      technologies: [
-        "Computer Vision",
-        "CNN & Deep Learning",
-        "Sensor Fusion",
-        "Edge Compute",
-        "Hardware-Software Integration",
-      ],
-      image: projectImasDarkBlueImage,
-      imageAlt:
-        "IMAS carbon-fiber stereo-vision perception sensor bar in dark blue studio lighting",
     },
     {
       slug: "dravyantra",
@@ -465,8 +465,39 @@ export const WORK_CONTENT = {
         "Dravyantra matte-black and brushed-aluminum fluidics prototype module in blue studio lighting",
     },
     {
-      slug: "carbonntracer",
+      slug: "imas",
       code: "PV-04",
+      title: "IMAS",
+      subtitle: "Intelligent Mobility Assistance System",
+      status: "Prototype",
+      theme: "darkBlue",
+      summary:
+        "A functional multi-sensor mobility assistance prototype combining stereo computer vision, spatial perception algorithms, and embedded edge compute.",
+      problemStatement:
+        "Dynamic real-world mobility environments require low-latency obstacle awareness and spatial perception without relying on constant cloud round-trips.",
+      engineeringFocus:
+        "Integrating synchronized dual optical camera feeds, depth estimation, and convolutional neural network inference directly on compact edge compute hardware.",
+      architectureOverview:
+        "The IMAS prototype pairs calibrated stereo vision lenses with onboard edge inference pipelines and real-time spatial telemetry translation for responsive assistance.",
+      keyModules: [
+        "Synchronized stereo-vision optical acquisition & calibration rig",
+        "Real-time CNN perception & depth-assisted spatial awareness pipeline",
+        "Embedded edge compute integration with low-latency telemetry output",
+      ],
+      technologies: [
+        "Computer Vision",
+        "CNN & Deep Learning",
+        "Sensor Fusion",
+        "Edge Compute",
+        "Hardware-Software Integration",
+      ],
+      image: projectImasDarkBlueImage,
+      imageAlt:
+        "IMAS carbon-fiber stereo-vision perception sensor bar in dark blue studio lighting",
+    },
+    {
+      slug: "carbonntracer",
+      code: "PV-05",
       title: "CarbonnTracer",
       subtitle: "Emissions Telemetry & Carbon Footprint Tracking System",
       status: "In Development",
@@ -494,37 +525,6 @@ export const WORK_CONTENT = {
       image: projectCarbonnTracerDarkGreenImage,
       imageAlt:
         "CarbonnTracer rugged atmospheric carbon telemetry sensor array in dark green studio lighting",
-    },
-    {
-      slug: "carbonlantis",
-      code: "PV-05",
-      title: "Carbonlantis",
-      subtitle: "Marine & Blue-Carbon Ecosystem Intelligence Platform",
-      status: "Concept",
-      theme: "oceanBlue",
-      summary:
-        "A coastal and marine blue-carbon intelligence concept pairing pressure-sealed aquatic telemetry pods with spatial and ecological data modeling.",
-      problemStatement:
-        "Monitoring coastal and marine carbon dynamics is logistically demanding due to harsh aquatic environments and limited continuous telemetry coverage.",
-      engineeringFocus:
-        "Exploring marine-grade composite sensor housing geometry, optical water-column sensing, and ecological telemetry visualization.",
-      architectureOverview:
-        "Carbonlantis conceptualizes a hydrodynamic aquatic sensor pod feeding water-quality and coastal carbon telemetry into a spatial monitoring web interface.",
-      keyModules: [
-        "Hydrodynamic pressure-sealed marine sensor pod concept",
-        "Multi-parameter aquatic & optical telemetry acquisition model",
-        "Coastal blue-carbon analytics and spatial visualization interface",
-      ],
-      technologies: [
-        "Marine Telemetry",
-        "Optical Sensing",
-        "System Architecture",
-        "Spatial Analytics",
-        "Product Design",
-      ],
-      image: projectCarbonlantisOceanBlueImage,
-      imageAlt:
-        "Carbonlantis hydrodynamic marine telemetry sensor pod in ocean blue studio lighting",
     },
   ] satisfies ProjectItem[],
 };
@@ -685,37 +685,30 @@ export const FOOTER_CONTENT = {
   contactPlaceholders: {
     email: {
       label: "Email",
-      placeholderValue: "contact@pathvision-placeholder.example",
-      note: "Configurable contact email placeholder",
+      placeholderValue: "office@pathvision.in",
+      note: "Official contact email",
     },
     phone: {
       label: "Phone",
-      placeholderValue: "+00 (000) 000-0000 [Placeholder]",
-      note: "Configurable phone number placeholder",
+      placeholderValue: "+91 6305 899 404",
+      note: "Official phone number",
     },
     address: {
       label: "Office",
-      placeholderValue: "R&D Studio Address [Configurable Placeholder]",
-      note: "Configurable office location placeholder",
+      placeholderValue: "Proddatur, Andhra Pradesh",
+      note: "Official office location",
     },
   },
   socialLinks: [
     {
       label: "LinkedIn",
-      placeholderValue: "LinkedIn profile URL (Configurable Placeholder)",
-      note: "Configure official LinkedIn URL in src/data/homepage.ts",
+      href: "https://www.linkedin.com/company/pathvision-innovations-pvt-ltd/",
     },
     {
-      label: "GitHub",
-      placeholderValue: "GitHub organization URL (Configurable Placeholder)",
-      note: "Configure official GitHub URL in src/data/homepage.ts",
+      label: "Instagram",
+      href: "https://www.instagram.com/pathvision_innovations",
     },
-    {
-      label: "X / Twitter",
-      placeholderValue: "X profile URL (Configurable Placeholder)",
-      note: "Configure official X profile URL in src/data/homepage.ts",
-    },
-  ] satisfies PlaceholderLink[],
+  ],
   legalLinks: [
     {
       label: "Privacy Policy",

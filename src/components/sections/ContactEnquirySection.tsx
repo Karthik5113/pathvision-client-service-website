@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { ArrowRight, CheckCircle2, Mail, MapPin, Clock } from "lucide-react";
+import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { FOOTER_CONTENT, SERVICES_CONTENT } from "@/data/homepage";
 
@@ -56,7 +56,10 @@ export function ContactEnquirySection() {
             </p>
 
             <div className="mt-8 space-y-4">
-              <div className="flex items-start gap-4 border border-[#D6C7B4] bg-[#EAE0D2] p-5">
+              <a
+                href={`mailto:${FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}`}
+                className="flex items-start gap-4 border border-[#D6C7B4] bg-[#EAE0D2] p-5 transition-colors hover:border-[#1C1410]"
+              >
                 <Mail
                   className="mt-0.5 h-5 w-5 shrink-0 text-[#47362D]"
                   aria-hidden="true"
@@ -69,7 +72,25 @@ export function ContactEnquirySection() {
                     {FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}
                   </p>
                 </div>
-              </div>
+              </a>
+
+              <a
+                href={`tel:${FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue.replace(/\s+/g, "")}`}
+                className="flex items-start gap-4 border border-[#D6C7B4] bg-[#EAE0D2] p-5 transition-colors hover:border-[#1C1410]"
+              >
+                <Phone
+                  className="mt-0.5 h-5 w-5 shrink-0 text-[#47362D]"
+                  aria-hidden="true"
+                />
+                <div>
+                  <p className="text-xs font-semibold tracking-[0.16em] text-[#5C493E] uppercase">
+                    Phone
+                  </p>
+                  <p className="mt-1 text-sm font-semibold text-[#1C1410]">
+                    {FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue}
+                  </p>
+                </div>
+              </a>
 
               <div className="flex items-start gap-4 border border-[#D6C7B4] bg-[#EAE0D2] p-5">
                 <MapPin
@@ -85,21 +106,6 @@ export function ContactEnquirySection() {
                       FOOTER_CONTENT.contactPlaceholders.address
                         .placeholderValue
                     }
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4 border border-[#D6C7B4] bg-[#EAE0D2] p-5">
-                <Clock
-                  className="mt-0.5 h-5 w-5 shrink-0 text-[#47362D]"
-                  aria-hidden="true"
-                />
-                <div>
-                  <p className="text-xs font-semibold tracking-[0.16em] text-[#5C493E] uppercase">
-                    Response Window
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-[#1C1410]">
-                    Within 1–2 business days
                   </p>
                 </div>
               </div>
