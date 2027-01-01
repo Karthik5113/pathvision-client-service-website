@@ -1,12 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  trailingSlash: true,
+
   images: {
+    unoptimized: true,
     qualities: [75, 95, 100],
   },
+
   turbopack: {
     rules: {
       "*.css": {
