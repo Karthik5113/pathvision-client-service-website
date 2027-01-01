@@ -54,7 +54,7 @@ export function AboutOverviewSection() {
           headlineAccent="Engineering."
           description={ABOUT_OVERVIEW_CONTENT.lead}
           primaryCta={{ label: "Vision & Mission", href: "#vision-mission" }}
-          secondaryCta={{ label: "Our Process", href: "#our-process" }}
+          secondaryCta={{ label: "What Sets Us Apart", href: "#what-sets-us-apart" }}
         />
       </div>
     </section>

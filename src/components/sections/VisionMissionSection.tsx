@@ -1,4 +1,3 @@
-import { Compass, Target } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionCurve } from "@/components/ui/SectionCurve";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -9,12 +8,10 @@ export function VisionMissionSection() {
   const cards = [
     {
       id: "vision",
-      icon: Compass,
       data: VISION_MISSION_CONTENT.vision,
     },
     {
       id: "mission",
-      icon: Target,
       data: VISION_MISSION_CONTENT.mission,
     },
   ];
@@ -39,23 +36,18 @@ export function VisionMissionSection() {
           </Reveal>
 
           <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-2">
-            {cards.map((card, idx) => {
-              const Icon = card.icon;
-              return (
-                <Reveal key={card.id} delay={0.1 + idx * 0.12} className="flex">
-                  <article
-                    id={card.id}
-                    className="flex w-full flex-col justify-between border border-[#D6C7B4] bg-[#EAE0D2]/70 p-8 transition-colors duration-300 hover:border-[#1C1410]/45 hover:bg-[#EAE0D2] sm:p-10"
-                  >
-                    <div>
-                      <div className="flex items-center justify-between border-b border-[#D6C7B4] pb-5">
-                        <span className="text-xs font-semibold tracking-[0.22em] text-[#5C493E] uppercase">
-                          {card.data.label}
-                        </span>
-                        <div className="flex h-10 w-10 items-center justify-center border border-[#D6C7B4] bg-[#F5EFE6] text-[#1C1410]">
-                          <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
-                        </div>
-                      </div>
+            {cards.map((card, idx) => (
+              <Reveal key={card.id} delay={0.1 + idx * 0.12} className="flex">
+                <article
+                  id={card.id}
+                  className="flex w-full flex-col justify-between border border-[#D6C7B4] bg-[#EAE0D2]/70 p-8 transition-colors duration-300 hover:border-[#1C1410]/45 hover:bg-[#EAE0D2] sm:p-10"
+                >
+                  <div>
+                    <div className="border-b border-[#D6C7B4] pb-5">
+                      <span className="text-xs font-semibold tracking-[0.22em] text-[#5C493E] uppercase">
+                        {card.data.label}
+                      </span>
+                    </div>
 
                       <h3 className="mt-7 font-[family-name:var(--font-cormorant)] text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-[#1C1410] sm:text-4xl">
                         {card.data.title}
@@ -82,8 +74,7 @@ export function VisionMissionSection() {
                     </ul>
                   </article>
                 </Reveal>
-              );
-            })}
+            ))}
           </div>
         </div>
       </section>

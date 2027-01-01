@@ -135,7 +135,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 sm:h-[68px] md:grid md:grid-cols-3 lg:px-8">
         {/* Left: Official Logo (links to Home /) */}
         <div className="justify-self-start">
-          <BrandLogo href="/" />
+          <BrandLogo href="/" tone={isOverLight ? "dark" : "light"} />
         </div>
 
         {/* Center: About Us, Work, Services */}
@@ -213,9 +213,6 @@ export function Navbar() {
                                   : "text-[#CBBBA8] hover:bg-[#251B16] hover:text-[#F5EFE6]"
                               }`}
                             >
-                              <span className="mt-0.5 text-[11px] font-semibold tracking-[0.16em] text-[#8B7664]">
-                                {service.number}
-                              </span>
                               <span className="flex flex-col">
                                 <span className="text-sm font-medium text-[#F5EFE6]">
                                   {service.title}
@@ -372,7 +369,7 @@ export function Navbar() {
                                 : "text-[#CBBBA8] hover:text-[#F5EFE6]"
                             }`}
                           >
-                            {service.number} · {service.title}
+                            {service.title}
                           </Link>
                         ))}
                       </div>

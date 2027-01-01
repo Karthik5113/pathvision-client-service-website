@@ -1,4 +1,3 @@
-import { ShieldCheck } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionCurve } from "@/components/ui/SectionCurve";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -29,16 +28,7 @@ export function OurValuesSection() {
             {OUR_VALUES_CONTENT.values.map((value, idx) => (
               <Reveal key={value.code} delay={idx * 0.12}>
                 <article className="flex h-full flex-col border border-[#D6C7B4] bg-[#EAE0D2] p-7 transition-colors duration-300 hover:border-[#1C1410]">
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold tracking-[0.2em] text-[#5C493E] tabular-nums">
-                      {value.code}
-                    </span>
-                    <ShieldCheck
-                      className="h-4 w-4 text-[#5C493E]"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <h3 className="mt-4 font-serif text-2xl font-medium text-[#1C1410]">
+                  <h3 className="font-serif text-2xl font-medium text-[#1C1410]">
                     {value.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#5C493E]">

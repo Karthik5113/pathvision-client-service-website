@@ -44,6 +44,28 @@ const PROJECT_SCREEN_GALLERIES: Record<string, string[]> = {
     "/images/screens/dravyantra/09-reports.png",
     "/images/screens/dravyantra/10-settings.jpg",
   ],
+  imas: [
+    "/images/screens/imas/01-landing.jpg",
+    "/images/screens/imas/02-sign-in.jpg",
+    "/images/screens/imas/03-sign-up.jpg",
+    "/images/screens/imas/04-dashboard.jpg",
+    "/images/screens/imas/05-fleet-map.jpg",
+    "/images/screens/imas/06-alert-center.jpg",
+    "/images/screens/imas/07-add-vehicle.jpg",
+    "/images/screens/imas/08-profile.jpg",
+    "/images/screens/imas/09-sign-out.jpg",
+  ],
+  carbonntracer: [
+    "/images/screens/carbonntracer/01-dashboard.png",
+    "/images/screens/carbonntracer/02-facility-management.jpg",
+    "/images/screens/carbonntracer/03-supply-manager.png",
+    "/images/screens/carbonntracer/04-biomass-supply.png",
+    "/images/screens/carbonntracer/05-create-biomass-slot.png",
+    "/images/screens/carbonntracer/06-biomass-sourcing.jpg",
+    "/images/screens/carbonntracer/07-biomass-preprocessing.png",
+    "/images/screens/carbonntracer/08-biochar-post-processing.png",
+    "/images/screens/carbonntracer/09-biochar-storage.png",
+  ],
 };
 
 export function ProjectScreenMockup({ project }: ProjectScreenMockupProps) {

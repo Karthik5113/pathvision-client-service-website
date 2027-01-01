@@ -32,7 +32,7 @@ export const VISION_MISSION_CONTENT = {
   eyebrow: "PURPOSE & DIRECTION",
   heading: "Guided by Engineering Rigor.",
   subheading:
-    "Every initiative at PathVision is anchored by clear long-term intent and disciplined technical execution.",
+    "Every initiative at PathVision Innovations is anchored by clear long-term intent and disciplined technical execution.",
   vision: {
     label: "Our Vision",
     title: "Making Intelligent Engineering Practical & Accessible.",
@@ -69,7 +69,7 @@ export const TEAM_CONTENT = {
   eyebrow: "OUR TEAM",
   heading: "Multidisciplinary Engineering Units.",
   subheading:
-    "PathVision operates through tightly integrated engineering units spanning research, software architecture, computer vision, and embedded hardware.",
+    "PathVision Innovations operates through tightly integrated engineering units spanning research, software architecture, computer vision, and embedded hardware.",
   units: [
     {
       code: "UNIT 01",
@@ -279,7 +279,7 @@ export const CLIENT_REVIEWS_CONTENT = {
   reviews: [
     {
       quote:
-        "PathVision translated our early agricultural telemetry concept into a cohesive mobile platform and sensor workflow with remarkable clarity and engineering discipline.",
+        "PathVision Innovations translated our early agricultural telemetry concept into a cohesive mobile platform and sensor workflow with remarkable clarity and engineering discipline.",
       author: "Product Lead",
       context: "Agritech & Field Intelligence Engagement",
     },

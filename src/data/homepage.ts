@@ -214,22 +214,22 @@ export const HERO_CONTENT = {
     "Precision matte-black optical sensor module and brushed-gold circuit architecture representing PathVision Innovations R&D",
   disciplines: [
     {
-      label: "01 / Digital Systems",
+      label: "Digital Systems",
       title: "Software & Product Engineering",
     },
     {
-      label: "02 / Applied Intelligence",
+      label: "Applied Intelligence",
       title: "Computer Vision & Deep Learning",
     },
     {
-      label: "03 / Physical Systems",
+      label: "Physical Systems",
       title: "Embedded Hardware & Prototyping",
     },
   ],
 };
 
 export const ABOUT_CONTENT = {
-  eyebrow: "ABOUT PATHVISION",
+  eyebrow: "ABOUT PATHVISION INNOVATIONS",
   heading: "Where Innovation Meets Engineering.",
   lead: "PathVision Innovations is a dedicated Research & Development and technology engineering company working across software platforms, intelligent algorithms, embedded hardware, and full-cycle product development.",
   body: "Rather than treating research and product engineering as separate worlds, our multidisciplinary approach bridges exploratory technical discovery with disciplined system implementation—moving methodically from problem definition to validated functional prototypes.",
@@ -246,7 +246,7 @@ export const ABOUT_CONTENT = {
     "Testing and refining products.",
   ],
   cta: {
-    label: "Discover PathVision",
+    label: "Discover PathVision Innovations",
     href: "/about",
   },
 };
@@ -374,16 +374,16 @@ export const WORK_CONTENT = {
     {
       slug: "carbonlantis",
       code: "PV-01",
-      title: "Carbonlantis",
-      subtitle: "Marine & Blue-Carbon Ecosystem Intelligence Platform",
+      title: "CarbonLantis",
+      subtitle: "Water-Based Carbon Removal & River-to-Ocean MRV Platform",
       status: "Concept",
       theme: "oceanBlue",
       summary:
-        "A coastal and marine blue-carbon intelligence concept pairing pressure-sealed aquatic telemetry pods with spatial and ecological data modeling.",
+        "A water-based carbon removal and river-to-ocean MRV platform uniting live aquatic telemetry, deterministic carbonate accounting, and audit-ready verification reporting.",
       problemStatement:
         "Monitoring coastal and marine carbon dynamics is logistically demanding due to harsh aquatic environments and limited continuous telemetry coverage.",
       engineeringFocus:
-        "Exploring marine-grade composite sensor housing geometry, optical water-column sensing, and ecological telemetry visualization.",
+        "Connecting real-time edge sensor pipelines with automated TEOS-10 and PyCO2SYS carbon removal calculations and immutable VVB compliance reports.",
       architectureOverview:
         "Carbonlantis conceptualizes a hydrodynamic aquatic sensor pod feeding water-quality and coastal carbon telemetry into a spatial monitoring web interface.",
       keyModules: [
@@ -392,11 +392,9 @@ export const WORK_CONTENT = {
         "Coastal blue-carbon analytics and spatial visualization interface",
       ],
       technologies: [
-        "Marine Telemetry",
-        "Optical Sensing",
-        "System Architecture",
-        "Spatial Analytics",
-        "Product Design",
+        "Water-Based Carbon Removal (CDR)",
+        "Environmental MRV & IoT Telemetry",
+        "Climate & Carbonate Analytics",
       ],
       image: projectCarbonlantisOceanBlueImage,
       imageAlt:
@@ -406,15 +404,15 @@ export const WORK_CONTENT = {
       slug: "agripulse-360",
       code: "PV-02",
       title: "AgriPulse 360",
-      subtitle: "Smart Agriculture & Field Telemetry Platform",
+      subtitle: "AI-Powered Smart Agriculture & Crop Advisory Platform",
       status: "Concept",
       theme: "green",
       summary:
-        "A smart agriculture platform uniting low-power field telemetry nodes, optical sensing, and unified web analytics for data-informed crop monitoring.",
+        "A multilingual smart agriculture and crop advisory platform uniting farm profiles, Soil Health Card scanning, stagewise crop planning, and irrigation calculators in one workspace.",
       problemStatement:
         "Agricultural operators often rely on fragmented manual sampling or disconnected sensors that lack unified field-level context for moisture, microclimate, and crop stress.",
       engineeringFocus:
-        "Defining low-power wireless sensor architectures, weather-sealed field enclosure geometry, and longitudinal analytics workflows for precision agricultural monitoring.",
+        "Integrating hybrid AI crop and soil intelligence, a multilingual agronomy assistant, direct produce marketplace workflows, and regional weather alerts.",
       architectureOverview:
         "AgriPulse 360 models a modular multi-node environmental telemetry topology pairing ruggedized optical and soil-atmosphere sensor nodes with a responsive web analytics dashboard.",
       keyModules: [
@@ -423,11 +421,9 @@ export const WORK_CONTENT = {
         "Unified web analytics dashboard for multi-zone field visibility",
       ],
       technologies: [
-        "IoT Telemetry",
-        "Environmental Sensing",
-        "Web Application",
-        "Low-Power Firmware",
-        "Data Analytics",
+        "Smart Agriculture",
+        "AgriTech",
+        "Crop & Soil Intelligence",
       ],
       image: projectAgriPulseGreenImage,
       imageAlt:
@@ -436,33 +432,31 @@ export const WORK_CONTENT = {
     {
       slug: "dravyantra",
       code: "PV-03",
-      title: "Dravyantra",
-      subtitle: "Precision Fluidics & Analytical Instrumentation System",
+      title: "DravYantra",
+      subtitle: "IoT Fleet Fuel Monitoring and Theft Detection Platform",
       status: "In Development",
       theme: "blue",
       summary:
-        "A precision instrumentation and fluidic sensing initiative uniting CNC-machined flow hardware, embedded control firmware, and diagnostic software.",
+        "An end-to-end fleet fuel intelligence platform giving operators real-time visibility into fuel usage, vehicle routes, idling, and unexpected fuel loss across their fleet.",
       problemStatement:
-        "Experimental and industrial fluidic testing setups frequently require custom flow control, repeatable sensor logging, and modular benchtop integration.",
+        "Fleet operators struggle with unmonitored fuel pilferage, excessive idling, and fragmented vehicle telemetry that make it difficult to track real-time fuel spend and route efficiency.",
       engineeringFocus:
-        "Co-engineering precision-machined optical flow chambers, closed-loop microcontroller actuation, and real-time diagnostic telemetry interfaces.",
+        "Delivering unified web and mobile fleet operations with automated theft and drop alerts, live trip tracking, mileage insights, and state-wise fuel comparisons.",
       architectureOverview:
-        "Dravyantra combines a borosilicate optical measurement cell, anodized aluminum manifold assembly, deterministic embedded firmware, and a companion telemetry control interface.",
+        "DravYantra streams unified 10-second JSON telemetry from an ESP32 edge hub to a Node.js backend that computes fuel loss, mileage, idling, overspeed, and CO2 for a Render-deployed Flutter web and mobile dashboard.",
       keyModules: [
-        "CNC-machined anodized manifold & optical borosilicate flow chamber",
-        "Closed-loop microcontroller sensing and flow-control firmware",
-        "Real-time calibration and diagnostic visualization software",
+        "ESP32 edge hub combining a Mercetech BLE fuel level sensor, NEO-6M GPS and ADXL345 vibration data into one JSON message every 10 seconds",
+        "Node.js backend engine that works out fuel level, consumption, theft and sudden drops, idling, overspeed, mileage, spend and CO2, using a live fuel price feed",
+        "Flutter web and mobile dashboard, deployed on Render, with a live hardware feed, suspect logs, alerts and a state-wise fuel price comparison",
       ],
       technologies: [
-        "Precision Hardware",
-        "Embedded Firmware",
-        "Sensor Integration",
-        "Signal Processing",
-        "Diagnostic UI",
+        "Fleet Management",
+        "Logistics & Transportation",
+        "Fuel Intelligence",
       ],
       image: projectDravyantraBlueImage,
       imageAlt:
-        "Dravyantra matte-black and brushed-aluminum fluidics prototype module in blue studio lighting",
+        "DravYantra IoT fleet fuel monitoring and theft detection dashboard",
     },
     {
       slug: "imas",
@@ -472,42 +466,43 @@ export const WORK_CONTENT = {
       status: "Prototype",
       theme: "darkBlue",
       summary:
-        "A functional multi-sensor mobility assistance prototype combining stereo computer vision, spatial perception algorithms, and embedded edge compute.",
+        "A multi-layered intelligent mobility safety platform that monitors driver attentiveness and forward road risks in real time to protect drivers and fleet assets.",
       problemStatement:
-        "Dynamic real-world mobility environments require low-latency obstacle awareness and spatial perception without relying on constant cloud round-trips.",
+        "Dynamic real-world mobility environments require low-latency obstacle awareness and driver monitoring without relying on constant cloud round-trips.",
       engineeringFocus:
-        "Integrating synchronized dual optical camera feeds, depth estimation, and convolutional neural network inference directly on compact edge compute hardware.",
+        "Combining proactive driver and road safety monitoring with centralized fleet tracking, overspeed alerts, and a mobile companion app for fleet oversight.",
       architectureOverview:
-        "The IMAS prototype pairs calibrated stereo vision lenses with onboard edge inference pipelines and real-time spatial telemetry translation for responsive assistance.",
+        "The IMAS platform pairs Raspberry Pi 5 edge processing on Ubuntu Server with real-time DMS/FCW computer vision, GPS telematics, and a FastAPI + PostgreSQL + AWS cloud monitoring backend.",
       keyModules: [
-        "Synchronized stereo-vision optical acquisition & calibration rig",
-        "Real-time CNN perception & depth-assisted spatial awareness pipeline",
-        "Embedded edge compute integration with low-latency telemetry output",
+        "Driver Monitoring System (DMS): Real-time driver fatigue, drowsiness, distraction, and phone-use detection using computer vision.",
+        "Forward Collision Warning (FCW): AI-powered road monitoring and vehicle detection to identify potential collision risks.",
+        "GPS-Based Vehicle Tracking: Live vehicle location monitoring, route tracking, and overspeed detection.",
+        "Raspberry Pi 5 Edge Integration: Embedded processing environment running Ubuntu Server for real-time hardware and software integration.",
+        "Cloud-Connected Backend: FastAPI-based backend integrated with PostgreSQL, AWS infrastructure, and real-time alert communication.",
+        "Live Monitoring & Telemetry: Driver and road-camera streaming, vehicle status updates, and centralized fleet monitoring.",
       ],
       technologies: [
-        "Computer Vision",
-        "CNN & Deep Learning",
-        "Sensor Fusion",
-        "Edge Compute",
-        "Hardware-Software Integration",
+        "Intelligent Mobility",
+        "Fleet Safety",
+        "Driver Assistance",
       ],
       image: projectImasDarkBlueImage,
       imageAlt:
-        "IMAS carbon-fiber stereo-vision perception sensor bar in dark blue studio lighting",
+        "IMAS intelligent mobility assistance mobile app and fleet safety system",
     },
     {
       slug: "carbonntracer",
       code: "PV-05",
-      title: "CarbonnTracer",
-      subtitle: "Emissions Telemetry & Carbon Footprint Tracking System",
+      title: "CarbonTracer",
+      subtitle: "Biochar MRV & Carbon Removal Accounting Platform",
       status: "In Development",
       theme: "darkGreen",
       summary:
-        "An environmental carbon telemetry and footprint tracking platform connecting atmospheric sensing arrays with verifiable digital emissions reporting.",
+        "A token-based biochar MRV and carbon removal accounting platform providing batch-level traceability from biomass sourcing and pyrolysis through lab QA and soil deployment.",
       problemStatement:
         "Organizations exploring emissions reduction need reliable, continuous measurement pipelines rather than static periodic spreadsheet estimates.",
       engineeringFocus:
-        "Designing multi-channel gas and particulate sensor arrays alongside structured time-series ingestion and emissions accounting software.",
+        "Automating net carbon removal calculations, multi-facility audit workflows, and review-ready MRV dashboards with exportable verification reports.",
       architectureOverview:
         "CarbonnTracer integrates ruggedized atmospheric telemetry hardware, edge validation firmware, and a centralized web platform for emissions trend analysis.",
       keyModules: [
@@ -516,11 +511,9 @@ export const WORK_CONTENT = {
         "Structured footprint reporting and anomaly detection dashboard",
       ],
       technologies: [
-        "Environmental Telemetry",
-        "Sensor Arrays",
-        "Embedded Systems",
-        "Time-Series Analytics",
-        "Web Platform",
+        "Carbon Accounting & MRV",
+        "Carbon Removal (Biochar)",
+        "Sustainability & Auditability",
       ],
       image: projectCarbonnTracerDarkGreenImage,
       imageAlt:

@@ -2,28 +2,12 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Boxes,
-  Cpu,
-  FlaskConical,
-  Layers,
-  ScanEye,
-  type LucideIcon,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionCurve } from "@/components/ui/SectionCurve";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { StickyOverlapSection } from "@/components/ui/StickyOverlapSection";
-import { SERVICES_CONTENT, type ServiceItem } from "@/data/homepage";
-
-const SERVICE_ICONS: Record<ServiceItem["iconKey"], LucideIcon> = {
-  digital: Layers,
-  vision: ScanEye,
-  hardware: Cpu,
-  research: FlaskConical,
-  prototyping: Boxes,
-};
+import { SERVICES_CONTENT } from "@/data/homepage";
 
 interface ServicesSectionProps {
   showOverviewLink?: boolean;
@@ -76,7 +60,6 @@ export function ServicesSection({
 
           <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {SERVICES_CONTENT.items.map((service, index) => {
-              const IconComponent = SERVICE_ICONS[service.iconKey];
               const isActive = hoveredSlug === service.slug;
 
               return (
@@ -92,20 +75,7 @@ export function ServicesSection({
                     }`}
                   >
                   <div>
-                    <div className="flex items-center justify-between">
-                      <div className="flex h-10 w-10 items-center justify-center border border-[#47362D] bg-[#1C1410] text-[#D9CBB8] transition-colors duration-300 group-hover:border-[#D9CBB8] group-hover:text-[#F5EFE6]">
-                        <IconComponent
-                          className="h-5 w-5"
-                          strokeWidth={1.6}
-                          aria-hidden="true"
-                        />
-                      </div>
-                      <span className="text-xs font-semibold tracking-[0.2em] text-[#A99785] tabular-nums">
-                        {service.number}
-                      </span>
-                    </div>
-
-                    <h3 className="mt-6 text-lg font-semibold leading-snug text-[#F5EFE6]">
+                    <h3 className="text-lg font-semibold leading-snug text-[#F5EFE6]">
                       {service.title}
                     </h3>
 

@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, type MouseEvent } from "react";
-import Image from "next/image";
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
@@ -20,18 +19,6 @@ const DISCIPLINE_DETAILS = [
 export function AboutSection() {
   const [activeStep, setActiveStep] = useState(0);
 
-  const updateCtaOrigin = (e: MouseEvent<HTMLAnchorElement>) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    e.currentTarget.style.setProperty("--hover-x", `${e.clientX - rect.left}px`);
-    e.currentTarget.style.setProperty("--hover-y", `${e.clientY - rect.top}px`);
-  };
-
-  const blobLayers = [
-    "ml-2 -mt-1.5 rounded-[44%] transition-transform duration-[950ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
-    "-ml-4 mt-2 rounded-[48%_38%_52%_42%] transition-transform delay-75 duration-[1150ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
-    "ml-3 mt-1 rounded-[38%_52%_42%_48%] transition-transform delay-150 duration-[1350ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
-  ];
-
   return (
     <StickyOverlapSection className="z-20">
       <section
@@ -45,37 +32,54 @@ export function AboutSection() {
           className="mx-auto max-w-7xl px-6 lg:px-8"
         >
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
-            {/* Left: Lab Visual + Core Engineering Pillars */}
+            {/* Left: Editorial About Highlight Card + Core Engineering Pillars */}
             <div className="lg:col-span-5">
-              <Reveal>
-                <figure
-                  data-crystal-about-figure=""
-                  className="group relative border border-[#D6C7B4] bg-[#EAE0D2] p-2.5 sm:p-3"
-                >
-                  <div
-                    data-crystal-about-image-box=""
-                    className="relative aspect-[4/3] w-full overflow-hidden bg-[#1C1410]"
-                  >
-                    <Image
-                      src={ABOUT_CONTENT.image}
-                      alt={ABOUT_CONTENT.imageAlt}
-                      fill
-                      loading="lazy"
-                      placeholder="blur"
-                      sizes="(max-width: 1024px) 100vw, 40vw"
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                    />
-                  </div>
-                  <figcaption className="mt-3 flex items-center justify-between border-t border-[#D6C7B4] px-1 pt-2.5 text-xs font-medium tracking-[0.14em] text-[#5C493E] uppercase">
-                    <span data-crystal-about-caption="">
-                      {ABOUT_CONTENT.imageCaption}
-                    </span>
-                    <span
-                      className="h-1.5 w-1.5 rounded-full bg-[#1C1410]"
-                      aria-hidden="true"
-                    />
-                  </figcaption>
-                </figure>
+              <Reveal delay={0.05}>
+                <div className="border border-[#D6C7B4] bg-[#1C1410] p-7 text-[#F5EFE6] sm:p-8">
+                  <p className="text-xs font-semibold tracking-[0.22em] text-[#D9CBB8] uppercase">
+                    Inside PathVision Innovations
+                  </p>
+                  <Reveal delay={0.12}>
+                    <h3 className="mt-3 font-[family-name:var(--font-cormorant)] text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-[#F5EFE6] sm:text-4xl">
+                      Built for Real World Impact, Not Just Ideas.
+                    </h3>
+                  </Reveal>
+                  <Reveal delay={0.2}>
+                    <p className="mt-4 text-sm leading-relaxed text-[#D9CBB8] sm:text-base">
+                      From early feasibility research to deployed hardware and
+                      intelligent software, see the vision, engineering culture,
+                      and standards that shape every system we deliver.
+                    </p>
+                  </Reveal>
+                  <Reveal delay={0.28}>
+                    <div className="mt-6 space-y-3 border-t border-[#47362D] pt-5 text-xs leading-relaxed text-[#EAE0D2] sm:text-sm">
+                      <p>
+                        <span className="font-semibold text-[#F5EFE6]">
+                          Unified Engineering Team:
+                        </span>{" "}
+                        Design, software, AI, and embedded hardware working
+                        together from day one.
+                      </p>
+                      <p>
+                        <span className="font-semibold text-[#F5EFE6]">
+                          Practical Execution:
+                        </span>{" "}
+                        Every prototype and platform is engineered for
+                        reliability in real operating environments.
+                      </p>
+                    </div>
+                  </Reveal>
+                  <Reveal delay={0.34}>
+                    <Link
+                      href={ABOUT_CONTENT.cta.href}
+                      data-crystal-about-cta=""
+                      className="mt-7 inline-flex items-center gap-2 border border-[#D9CBB8]/45 px-5 py-2.5 text-xs font-semibold tracking-wide text-[#F5EFE6] transition-colors hover:border-[#F5EFE6] hover:bg-[#F5EFE6] hover:text-[#1C1410] sm:text-sm"
+                    >
+                      <span>{ABOUT_CONTENT.cta.label}</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </Reveal>
+                </div>
               </Reveal>
 
               {/* Three Core Disciplines */}
@@ -169,14 +173,6 @@ export function AboutSection() {
                                 : "bg-transparent hover:bg-[#EAE0D2]/45"
                             }`}
                           >
-                            <span
-                              data-crystal-about-step-num=""
-                              className={`mt-0.5 text-xs font-bold tabular-nums transition-colors duration-200 ${
-                                isActive ? "text-[#1C1410]" : "text-[#7A6658]"
-                              }`}
-                            >
-                              0{index + 1}
-                            </span>
                             <div className="min-w-0 flex-1">
                               <p
                                 data-crystal-about-step-text=""
@@ -206,34 +202,6 @@ export function AboutSection() {
                   })}
                 </ol>
               </div>
-
-              <Reveal delay={0.16} className="mt-8">
-                <Link
-                  href={ABOUT_CONTENT.cta.href}
-                  data-crystal-about-cta=""
-                  onMouseEnter={updateCtaOrigin}
-                  onMouseMove={updateCtaOrigin}
-                  onMouseLeave={updateCtaOrigin}
-                  className="group relative inline-flex items-center gap-2 overflow-hidden border border-[#1C1410] bg-transparent px-5 py-3 text-xs font-semibold tracking-wide text-[#1C1410] transition-colors duration-[950ms] ease-out hover:text-[#F5EFE6] sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-sm"
-                >
-                  {blobLayers.map((layerClass, idx) => (
-                    <span
-                      key={idx}
-                      aria-hidden="true"
-                      style={{
-                        left: "var(--hover-x, 50%)",
-                        top: "var(--hover-y, 50%)",
-                      }}
-                      className={`pointer-events-none absolute h-44 w-44 -translate-x-1/2 -translate-y-1/2 scale-0 bg-[#1C1410] group-hover:scale-[2.8] ${layerClass}`}
-                    />
-                  ))}
-                  <span className="relative z-10">{ABOUT_CONTENT.cta.label}</span>
-                  <ArrowRight
-                    className="relative z-10 h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
-              </Reveal>
             </div>
           </div>
         </div>

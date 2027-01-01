@@ -35,7 +35,7 @@ export default function ServicesPage() {
                   >
                     <div>
                       <p className="text-xs font-semibold tracking-[0.2em] text-[#5C493E] uppercase">
-                        Discipline {service.number}
+                        {service.shortTitle}
                       </p>
                       <h3 className="mt-2 text-xl font-bold text-[#1C1410]">
                         {service.title}

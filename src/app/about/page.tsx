@@ -3,15 +3,13 @@ import { AboutOverviewSection } from "@/components/sections/AboutOverviewSection
 import { ClientReviewsSection } from "@/components/sections/ClientReviewsSection";
 import { Footer } from "@/components/sections/Footer";
 import { Navbar } from "@/components/sections/Navbar";
-import { OurProcessSection } from "@/components/sections/OurProcessSection";
-import { OurValuesSection } from "@/components/sections/OurValuesSection";
 import { VisionMissionSection } from "@/components/sections/VisionMissionSection";
 import { WhatSetsUsApartSection } from "@/components/sections/WhatSetsUsApartSection";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Explore PathVision Innovations — our company overview, vision, mission, values, engineering process, and client reviews.",
+    "Explore PathVision Innovations — our company overview, vision, mission, what sets us apart, and client reviews.",
 };
 
 export default function AboutPage() {
@@ -22,8 +20,6 @@ export default function AboutPage() {
         <AboutOverviewSection />
         <VisionMissionSection />
         <WhatSetsUsApartSection />
-        <OurValuesSection />
-        <OurProcessSection />
         <ClientReviewsSection />
       </main>
       <Footer />

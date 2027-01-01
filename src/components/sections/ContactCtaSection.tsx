@@ -83,10 +83,8 @@ export function ContactCtaSection() {
               />
 
               <div className="mx-auto max-w-3xl text-center">
-                <div className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.22em] text-[#D9CBB8] uppercase">
-                  <span className="h-px w-6 bg-[#D9CBB8]" aria-hidden="true" />
+                <div className="inline-flex items-center text-xs font-semibold tracking-[0.22em] text-[#D9CBB8] uppercase">
                   <span>{FINAL_CTA_CONTENT.eyebrow}</span>
-                  <span className="h-px w-6 bg-[#D9CBB8]" aria-hidden="true" />
                 </div>
 
                 <h2

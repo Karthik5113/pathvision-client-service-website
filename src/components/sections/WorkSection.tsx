@@ -64,14 +64,8 @@ export function WorkSection({ showAllIndexLink = true }: WorkSectionProps) {
                 className={`flex w-full flex-col justify-between border p-8 transition-colors duration-300 sm:p-10 ${activeTheme.cardBgClass} ${activeTheme.borderClass}`}
               >
               <div>
-                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
-                  <span className="text-xs font-semibold tracking-[0.2em] text-white/75 uppercase">
-                    {activeProject.code}
-                  </span>
-                </div>
-
                 <p
-                  className={`mt-7 text-xs font-semibold tracking-[0.18em] uppercase ${activeTheme.accentTextClass}`}
+                  className={`text-xs font-semibold tracking-[0.18em] uppercase ${activeTheme.accentTextClass}`}
                 >
                   {activeProject.subtitle}
                 </p>
@@ -140,14 +134,9 @@ export function WorkSection({ showAllIndexLink = true }: WorkSectionProps) {
                               aria-hidden="true"
                             />
                             <div className="min-w-0 flex-1">
-                              <div className="flex items-center gap-2.5">
-                                <span className="text-[11px] font-bold tracking-[0.18em] text-[#7A6658] tabular-nums">
-                                  0{index + 1}
-                                </span>
-                                <h3 className="truncate font-[family-name:var(--font-cormorant)] text-2xl font-medium tracking-[-0.015em] text-[#1C1410]">
-                                  {project.title}
-                                </h3>
-                              </div>
+                              <h3 className="truncate font-[family-name:var(--font-cormorant)] text-2xl font-medium tracking-[-0.015em] text-[#1C1410]">
+                                {project.title}
+                              </h3>
                               <p className="mt-0.5 truncate text-xs text-[#5C493E] sm:text-sm">
                                 {project.subtitle}
                               </p>

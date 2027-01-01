@@ -56,7 +56,7 @@ export function FaqSection() {
 
             <div className="lg:col-span-7">
               <div className="divide-y divide-[#47362D] border-y border-[#47362D]">
-                {FAQ_CONTENT.items.map((item, index) => {
+                {FAQ_CONTENT.items.map((item) => {
                   const isOpen = openId === item.id;
                   const buttonId = `${item.id}-trigger`;
                   const panelId = `${item.id}-panel`;
@@ -72,13 +72,8 @@ export function FaqSection() {
                           onClick={() => toggleItem(item.id)}
                           className="group flex w-full cursor-pointer items-start justify-between gap-4 py-5 text-left transition-colors"
                         >
-                          <span className="flex items-start gap-4">
-                            <span className="mt-1 text-xs font-semibold text-[#D9CBB8] tabular-nums">
-                              0{index + 1}
-                            </span>
-                            <span className="text-base font-semibold text-[#F5EFE6] transition-colors group-hover:text-[#D9CBB8] sm:text-lg">
-                              {item.question}
-                            </span>
+                          <span className="text-base font-semibold text-[#F5EFE6] transition-colors group-hover:text-[#D9CBB8] sm:text-lg">
+                            {item.question}
                           </span>
 
                           <ChevronDown
@@ -95,7 +90,7 @@ export function FaqSection() {
                         role="region"
                         aria-labelledby={buttonId}
                         hidden={!isOpen}
-                        className="pb-6 pl-8 pr-8 text-sm leading-relaxed text-[#CBBBA8] sm:text-base"
+                        className="pb-6 pr-8 text-sm leading-relaxed text-[#CBBBA8] sm:text-base"
                       >
                         {item.answer}
                       </div>

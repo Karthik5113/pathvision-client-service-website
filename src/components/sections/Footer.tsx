@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
 import { AccessibleModal } from "@/components/ui/AccessibleModal";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Reveal } from "@/components/ui/Reveal";
@@ -70,53 +69,35 @@ export function Footer() {
               Contact Channels
             </h2>
             <ul className="mt-4 space-y-3.5 text-sm">
-              <li className="flex items-start gap-3">
-                <Mail
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#D9CBB8]"
-                  aria-hidden="true"
-                />
-                <div>
-                  <span className="block text-xs text-[#CBBBA8]/70">
-                    {FOOTER_CONTENT.contactPlaceholders.email.label}
-                  </span>
-                  <a
-                    href={`mailto:${FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}`}
-                    className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
-                  >
-                    {FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}
-                  </a>
-                </div>
+              <li>
+                <span className="block text-xs text-[#CBBBA8]/70">
+                  {FOOTER_CONTENT.contactPlaceholders.email.label}
+                </span>
+                <a
+                  href={`mailto:${FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}`}
+                  className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
+                >
+                  {FOOTER_CONTENT.contactPlaceholders.email.placeholderValue}
+                </a>
               </li>
-              <li className="flex items-start gap-3">
-                <Phone
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#D9CBB8]"
-                  aria-hidden="true"
-                />
-                <div>
-                  <span className="block text-xs text-[#CBBBA8]/70">
-                    {FOOTER_CONTENT.contactPlaceholders.phone.label}
-                  </span>
-                  <a
-                    href={`tel:${FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue.replace(/\s+/g, "")}`}
-                    className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
-                  >
-                    {FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue}
-                  </a>
-                </div>
+              <li>
+                <span className="block text-xs text-[#CBBBA8]/70">
+                  {FOOTER_CONTENT.contactPlaceholders.phone.label}
+                </span>
+                <a
+                  href={`tel:${FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue.replace(/\s+/g, "")}`}
+                  className="text-[#F5EFE6]/90 transition-colors hover:text-[#F5EFE6] hover:underline"
+                >
+                  {FOOTER_CONTENT.contactPlaceholders.phone.placeholderValue}
+                </a>
               </li>
-              <li className="flex items-start gap-3">
-                <MapPin
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#D9CBB8]"
-                  aria-hidden="true"
-                />
-                <div>
-                  <span className="block text-xs text-[#CBBBA8]/70">
-                    {FOOTER_CONTENT.contactPlaceholders.address.label}
-                  </span>
-                  <span className="text-[#F5EFE6]/90">
-                    {FOOTER_CONTENT.contactPlaceholders.address.placeholderValue}
-                  </span>
-                </div>
+              <li>
+                <span className="block text-xs text-[#CBBBA8]/70">
+                  {FOOTER_CONTENT.contactPlaceholders.address.label}
+                </span>
+                <span className="text-[#F5EFE6]/90">
+                  {FOOTER_CONTENT.contactPlaceholders.address.placeholderValue}
+                </span>
               </li>
             </ul>
           </Reveal>

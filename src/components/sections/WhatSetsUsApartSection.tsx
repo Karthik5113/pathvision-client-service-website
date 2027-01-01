@@ -1,4 +1,3 @@
-import { Layers } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionCurve } from "@/components/ui/SectionCurve";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -30,16 +29,7 @@ export function WhatSetsUsApartSection() {
               <Reveal key={pillar.number} delay={idx * 0.12}>
                 <article className="flex h-full flex-col justify-between border border-[#47362D] bg-[#251B16] p-8 transition-colors duration-300 hover:border-[#D9CBB8]/60 sm:p-9">
                   <div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-semibold tracking-[0.2em] text-[#D9CBB8] uppercase">
-                        Pillar {pillar.number}
-                      </span>
-                      <Layers
-                        className="h-4 w-4 text-[#8B7664]"
-                        aria-hidden="true"
-                      />
-                    </div>
-                    <h3 className="mt-4 font-serif text-2xl font-medium text-[#F5EFE6] sm:text-3xl">
+                    <h3 className="font-serif text-2xl font-medium text-[#F5EFE6] sm:text-3xl">
                       {pillar.title}
                     </h3>
                     <p className="mt-3 text-sm leading-relaxed text-[#CBBBA8] sm:text-base">

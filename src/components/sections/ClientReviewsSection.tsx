@@ -1,4 +1,3 @@
-import { Quote } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionCurve } from "@/components/ui/SectionCurve";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -30,11 +29,7 @@ export function ClientReviewsSection() {
               <Reveal key={review.context} delay={idx * 0.14}>
                 <article className="flex h-full flex-col justify-between border border-[#D6C7B4] bg-[#EAE0D2] p-8 transition-colors duration-300 hover:border-[#1C1410]">
                   <div>
-                    <Quote
-                      className="h-6 w-6 text-[#5C493E]/70"
-                      aria-hidden="true"
-                    />
-                    <blockquote className="mt-5 text-base leading-relaxed text-[#47362D]">
+                    <blockquote className="text-base leading-relaxed text-[#47362D]">
                       &ldquo;{review.quote}&rdquo;
                     </blockquote>
                   </div>

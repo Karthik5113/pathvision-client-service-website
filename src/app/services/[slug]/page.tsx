@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Footer } from "@/components/sections/Footer";
 import { Navbar } from "@/components/sections/Navbar";
 import { ServiceModelMockup } from "@/components/services/ServiceModelMockup";
@@ -125,7 +125,7 @@ async function ServiceDetailContent({
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-8">
           <CrystalHeadline
-            eyebrow={`DISCIPLINE ${service.number} — ${service.shortTitle.toUpperCase()}`}
+            eyebrow={service.shortTitle.toUpperCase()}
             headlineLead={headlineLead}
             headlineAccent={headlineAccent}
             description={service.summary}
@@ -218,20 +218,11 @@ async function ServiceDetailContent({
                   <li key={capability}>
                     <Reveal
                       delay={idx * 0.14}
-                      className="flex h-full items-start gap-3 border border-[#D6C7B4] bg-[#EAE0D2] p-5"
+                      className="flex h-full items-center border border-[#D6C7B4] bg-[#EAE0D2] p-5"
                     >
-                      <CheckCircle2
-                        className="mt-0.5 h-5 w-5 shrink-0 text-[#47362D]"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <p className="text-[11px] font-semibold tracking-[0.18em] text-[#5C493E] uppercase">
-                          0{idx + 1}
-                        </p>
-                        <p className="mt-1 text-base font-semibold text-[#1C1410]">
-                          {capability}
-                        </p>
-                      </div>
+                      <p className="text-base font-semibold text-[#1C1410]">
+                        {capability}
+                      </p>
                     </Reveal>
                   </li>
                 ))}
@@ -240,20 +231,20 @@ async function ServiceDetailContent({
           </div>
 
           {/* Previous / Next Service Navigation */}
-          <Reveal className="mt-14 flex flex-col justify-between gap-4 border-t border-[#D6C7B4] pt-8 sm:flex-row sm:items-center">
+          <Reveal className="mt-14 flex flex-col justify-between gap-3 border-t border-[#D6C7B4] pt-8 sm:flex-row sm:items-center sm:gap-4">
             <Link
               href={`/services/${prevService.slug}`}
-              className="group inline-flex items-center gap-3 text-sm font-medium text-[#5C493E] transition-colors hover:text-[#1C1410]"
+              className="group flex w-full items-center gap-3 border border-[#D6C7B4] bg-[#EAE0D2]/60 px-4 py-3.5 text-left text-sm font-medium text-[#5C493E] transition-colors hover:text-[#1C1410] sm:w-auto sm:border-0 sm:bg-transparent sm:p-0"
             >
               <ArrowLeft
-                className="h-4 w-4 transition-transform group-hover:-translate-x-1"
+                className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-x-1"
                 aria-hidden="true"
               />
-              <span>
+              <span className="min-w-0">
                 <span className="block text-[11px] tracking-[0.16em] uppercase opacity-75">
-                  Previous ({prevService.number})
+                  Previous
                 </span>
-                <span className="font-semibold text-[#1C1410]">
+                <span className="block font-semibold text-[#1C1410]">
                   {prevService.title}
                 </span>
               </span>
@@ -261,18 +252,18 @@ async function ServiceDetailContent({
 
             <Link
               href={`/services/${nextService.slug}`}
-              className="group inline-flex items-center gap-3 text-right text-sm font-medium text-[#5C493E] transition-colors hover:text-[#1C1410] sm:self-end"
+              className="group flex w-full items-center justify-between gap-3 border border-[#D6C7B4] bg-[#EAE0D2]/60 px-4 py-3.5 text-left text-sm font-medium text-[#5C493E] transition-colors hover:text-[#1C1410] sm:w-auto sm:justify-end sm:border-0 sm:bg-transparent sm:p-0 sm:text-right"
             >
-              <span>
+              <span className="min-w-0">
                 <span className="block text-[11px] tracking-[0.16em] uppercase opacity-75">
-                  Next ({nextService.number})
+                  Next
                 </span>
-                <span className="font-semibold text-[#1C1410]">
+                <span className="block font-semibold text-[#1C1410]">
                   {nextService.title}
                 </span>
               </span>
               <ArrowRight
-                className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1"
                 aria-hidden="true"
               />
             </Link>

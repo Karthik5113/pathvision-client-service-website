@@ -28,10 +28,7 @@ export function OurProcessSection() {
             {OUR_PROCESS_CONTENT.steps.map((item, idx) => (
               <Reveal key={item.step} delay={idx * 0.12}>
                 <article className="flex h-full flex-col border border-[#47362D] bg-[#251B16] p-7 transition-colors duration-300 hover:border-[#D9CBB8]/60">
-                  <span className="text-[11px] font-semibold tracking-[0.2em] text-[#D9CBB8] uppercase">
-                    {item.step}
-                  </span>
-                  <h3 className="mt-4 font-serif text-2xl font-medium text-[#F5EFE6]">
+                  <h3 className="font-serif text-2xl font-medium text-[#F5EFE6]">
                     {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#CBBBA8]">
